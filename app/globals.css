@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "../styles/theme.css";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    Segoe UI,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  background: var(--ms-bg);
+  color: var(--ms-text);
+}
+
+.panel {
+  border: 1px solid var(--ms-border);
+  background: #fff;
+}
+
+.desk-bg {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.06)),
+    repeating-linear-gradient(
+      90deg,
+      #9a6b45 0px,
+      #9a6b45 8px,
+      #8d5f3b 8px,
+      #8d5f3b 16px
+    );
+}

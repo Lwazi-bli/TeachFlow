@@ -1,0 +1,11 @@
+:root {
+  --ms-blue: #0078d4;
+  --ms-bg: #ffffff;
+  --ms-surface: #f5f5f5;
+  --ms-text: #323130;
+  --ms-muted: #605e5c;
+  --ms-border: #e1dfdd;
+  --ms-success: #107c10;
+  --ms-warning: #ffb900;
+  --ms-error: #d13438;
+}
