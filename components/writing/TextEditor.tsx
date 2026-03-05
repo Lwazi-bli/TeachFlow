@@ -22,6 +22,7 @@ interface TextEditorProps {
 
 export function TextEditor({ value, onChange }: TextEditorProps) {
   const editor = useEditor({
+    immediatelyRender: false,
     extensions: [
       StarterKit,
       Underline,
